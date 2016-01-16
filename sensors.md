@@ -1,0 +1,6 @@
+# Sensors used on the RoverSentry Raspberry Pi
+
+|    Sensor        |   Part#      |Spec|Image| Sample Code|
+|------------------|--------------|-----|-----|-----|
+|PIR Motion Sensor | 	HC-SR501  | [PIR Motion Sensor Guide](https://learn.adafruit.com/downloads/pdf/pir-passive-infrared-proximity-motion-sensor.pdf) |<a href="http://www.rototron.info/wp-content/uploads/PiMotion01.jpg"><img src="http://www.rototron.info/wp-content/uploads/PiMotion01.jpg" align="middle" width="100%" height="100%"></a>| [Sample Python code](http://www.raspberrypi-spy.co.uk/2013/01/cheap-pir-sensors-and-the-raspberry-pi-part-1/)|
+| Ultrasonic Sensor |  HC-SR04  | [HCSRO4 Users Guide](http://tonido.home:10001/app/websharepro/share/CloudDrive/Apps/Arduino/Tank/reference/HC-SR04Users_Manual.pdf)  |<a href="http://www.learningaboutelectronics.com/images/HC-SR04-Ultrasonic-distance-sensor-pinout.png"> <img src="http://www.learningaboutelectronics.com/images/HC-SR04-Ultrasonic-distance-sensor-pinout.png" align="middle" width="100%" height="100%"> </a>|
