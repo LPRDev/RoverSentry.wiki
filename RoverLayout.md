@@ -10,7 +10,7 @@ Black holes connect to the other panels. Green depicts the Raspberry Pi. Blue is
 </td>
     <td align="right">
         <a href="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BasePanel.png">
-            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BasePanel.png" width="50%" height="50%">
+            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BasePanel.png" width="100%" height="100%">
         </a>
 </td>
   </tr>
@@ -24,7 +24,7 @@ The front panel holds the camera and infrared device. The camera is mounted usin
 </td>
     <td align="right">
         <a href="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BackPanel.png">
-            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BackPanel.png" width="50%" height="50%">
+            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BackPanel.png" width="100%" height="100%">
         </a>
     </td>
   </tr>
@@ -38,7 +38,7 @@ The rear panel contains the Ardupilot APM module. It is mounted on Velcro and se
 </td>
     <td align="right">
          <a href="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BackPanel.png">
-             <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BackPanel.png" width="50%" height="50%">
+             <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_BackPanel.png" width="100%" height="100%">
          </a>
 </td>
   </tr>
