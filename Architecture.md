@@ -17,13 +17,9 @@ Custom SW developed for the Rover Sentry consists of the following modules:
 * __Sonar app__ : A modified c++ module that utilizes opensource libraries for interfacing to the HC-06 sonar sensor.
 * __PIR app__ : A modified c++ module that utilizes open source libraries for interfacing to the PIR heat sensor.   
 
-# APM 2.6 SW
+# AutoPilot Controller Module SW
 
 Open Source software:
 
 * [__ArduRover firmware__](https://github.com/diydrones/ardupilot) : This firmware is modified by RoverSentry to provide control via the APM Server.
-
-APM Custom Software
-
-* __APM Server__: A custom server that receives commands from the APM control module on the raspberry pi.
 
