@@ -1,5 +1,5 @@
 # Overview
-The Raspberry Pi interfaces with the PIR (infrared) and Ultrasonic sensors. It will receive and process signals from these sensors and return a trigger signal to the Ultrasonic. The sensors all use 4 pin connectors and the corresponding connectors on the pi will be setup to align with the correct pins on the sensor. The cabling and board connections are as follows:
+The Raspberry Pi interfaces with the PIR (infrared) and Ultrasonic sensors. It will poll the sensors and send commands to the Autopilot module. The sensors use 4 pin connectors and the corresponding connectors on the pi will use the proto board with cables to interface with the sensor. The cabling and board connections are as follows:
 
 <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentryCables.png" width="70%"  height="70%" >
 
