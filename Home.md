@@ -1,4 +1,7 @@
-Welcome to the RoverSentry wiki!
+# Welcome to the RoverSentry wiki!
+<a href="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_1.png">
+<img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_small.png" align="right"></a>
+
 
 # Project Setup
 * [Parts list](partsList)
