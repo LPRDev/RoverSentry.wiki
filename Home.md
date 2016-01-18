@@ -5,14 +5,14 @@ Welcome to the RoverSentry wiki!
 * [Software](Software)
 
 # Architecture
-* [Rover Sentry SW Architecture](Architecture)
 * [Rover Mechanical Layout] (RoverLayout)
-* [APM to Pi Communication Port Selection](Ports)
+* [Rover Sentry SW Architecture](Architecture)
 * [Rover Sensors](sensors)
+
+##APM Specific Designs 
+* [APM to Pi Communication Port Selection](Ports)
+* [APM Wiring](APM_Wiring)
 
 # Project Development
 * [Raspberry Pi Webapp](webapp)
-* [Android App](AndroidAppDev)
 * [Ardupilot software hack](APMSW)
-* [Pi Wiring](Pi_prototype)
-
