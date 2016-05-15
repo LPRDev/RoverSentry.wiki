@@ -6,3 +6,6 @@ sudo apt-get update
 sudo apt-get install python-numpy python-opencv python-serial python-pyparsing python-wxgtk2.8 python-dev
 pip install droneapi
 ```
+# Useful references
+* [Dronekit API reference](http://android.dronekit.io/javadoc/index.html?overview-summary.html)
+* [Mavlink Commands](https://pixhawk.ethz.ch/mavlink/)
