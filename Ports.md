@@ -6,7 +6,7 @@ Dronekit will use the mav-link protocol to communicate between the Raspberry Pi 
 |  USB        |  Universal Serial Bus (USB), is a current industry standard for serial communications and providing small amounts (<300 ma) of power. | Pi2 has 4 USB connectors, 1 used for a wifi dongle. Micro usb is used for power|  Used for programming flash on APM | 4" USB is the cable can handle the connection |
 | UART       | A universal asynchronous receiver/transmitter (UART) is a computer hardware device that translates data between parallel and serial forms. UARTs are commonly used in conjunction with communication standards such as RS-232, RS-422 or RS-485.|  GPIO 14 and 15 | UART 0 is shared with USB, UART 2 is open. UART pins are NOT exposed on APM2.6 | Would require [hardware hack](https://github.com/LPRDev/RoverSentry/blob/master/images/APM_26_UART_Connector_mod.jpg) to expose UART 2 pins on APM| 
 
-## Refernces
+## References
 http://python.dronekit.io/guide/connecting_vehicle.html
 
 # Notes on Pi Communication Port Options
