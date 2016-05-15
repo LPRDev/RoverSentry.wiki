@@ -13,7 +13,7 @@
 * [Rover Sensors](sensors)
 
 ##APM Specific Designs 
-* [APM to Pi Communication Port Selection](Ports)
+* [APM to Pi Communication](Ports)
 * [APM Wiring](APM_Wiring)
 
 # Project Development
