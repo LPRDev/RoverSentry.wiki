@@ -7,5 +7,7 @@ sudo apt-get install python-numpy python-opencv python-serial python-pyparsing p
 pip install droneapi
 ```
 # Useful references
+* [Mavlink overview](MAVLink Micro Air Vehicle Communication Protocol)
 * [Dronekit API reference](http://android.dronekit.io/javadoc/index.html?overview-summary.html)
 * [Mavlink Commands](https://pixhawk.ethz.ch/mavlink/)
+* [MavLink Tutorial for Absolute Dummies](http://dev.ardupilot.com/wp-content/uploads/sites/6/2015/05/MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf)
