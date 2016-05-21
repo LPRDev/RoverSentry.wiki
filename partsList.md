@@ -15,5 +15,6 @@
 | SD Card (32 GB) |                         |                    | |
 |   GPS Receiver  |Ublox NEO-6M High Precision GPS Module|  [Data Sheet](https://www.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_%28GPS.G6-HW-09005%29.pdf?utm_source=en%2Fimages%2Fdownloads%2FProduct_Docs%2FNEO-6_DataSheet_%28GPS.G6-HW-09005%29.pdf)                    | |
 |  Sonar Sensor   |     HC-SR04        | [HC-SRO4 Users Guide](http://tonido.home:10001/app/websharepro/share/CloudDrive/Apps/Arduino/Tank/reference/HC-SR04Users_Manual.pdf) | [ModMyPi-SR04](http://www.modmypi.com/blog/hc-sr04-ultrasonic-range-sensor-on-the-raspberry-pi) |
+| High Performance Ultrasonic Rangefinder | LV-MaxSonar-EZ4 |  [Data Sheet] (http://maxbotix.com/documents/LV-MaxSonar-EZ_Datasheet.pdf)| [LV-MaxSonar-EZ4 Wiring Diagram for APM](http://planner.ardupilot.com/wp-content/uploads/sites/5/2014/08/RangeFinder_MaxbotixAnalog_APM2.jpg) |
 |   Heat Sensor   |    HC-SR501       | [PIR Motion Sensor] (https://learn.adafruit.com/downloads/pdf/pir-passive-infrared-proximity-motion-sensor.pdf) | [ModMyPi-PIR](http://www.modmypi.com/blog/raspberry-pi-gpio-sensing-motion-detection)|
 | Plexyglass for mounting components  |     202090134     | [10 in. x 8 in. Polycarbonate Sheet](http://www.homedepot.com/p/LEXAN-10-in-x-8-in-Polycarbonate-Sheet-31-GE-XL-1/202090134)|  |
