@@ -1,6 +1,6 @@
 [Dronekit](http://python.dronekit.io/) will be used to handle the communications between the raspberrypi and the APM 2.0 module. It provides the provides an API that allows the raspberry pi (referred to as a "Companion Computer") to use the mav-link protocol to communicate with the ardupilot software running on the APM 2.0.  
 
-Dronekit installation on the Raspberry Pi: (from [droneapi-tutorial](http://ardupilot.org/dev/docs/droneapi-tutorial.html)). Note that pt-get install python-pip had a broken version of pip so a alternative version was installed via curl:
+Dronekit installation on the Raspberry Pi: (from [droneapi-tutorial](http://ardupilot.org/dev/docs/droneapi-tutorial.html)). Note that apt-get install python-pip had a broken version of pip so a alternative version was installed via curl:
 ```
 sudo apt-get update 
 sudo apt-get install python-numpy python-opencv python-serial python-pyparsing python-wxgtk2.8 python-dev
@@ -15,6 +15,7 @@ vehicle = connect('/dev/ttyACM0',wait_ready=True)
 print " System status: %s" % vehicle.system_status.state
 ```  
 running the python code:
+
 $ python dronekit_init.py
 ```
 >>> Calibrating barometer
