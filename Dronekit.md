@@ -8,6 +8,8 @@ sudo curl https://bootstrap.pypa.io/get-pip.py | sudo python
 sudo pip install dronekit
 sudo pip install dronekit-sitl
 ```
+A small micro USB to USB cable was placed between the RaspberryPi and the APM 2.6 module. We noted that the device mapped to /dev/ttyACM0 and not /dev/ttyUSB0 as shown in most examples. ttyACM0 implies a serial port, so use a baud rate of 115200 id needed. Note the snippet below uses /dev/ttyACM0. 
+
 To test the connection between the pi and the APM 2.6 module the following python file (dronekit_init.py) was created:
 ```
 from dronekit import connect
