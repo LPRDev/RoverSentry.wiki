@@ -4,7 +4,9 @@
 1. Install [Raspian Jesse](https://www.raspberrypi.org/downloads/raspbian/) on the Raspberry Pi 2 (one should work but the video will be slower)
 1. Install Apache 2 (sudo apt-get Apache2)
 1. Install the [UV4l user space PiCam driver and streamer](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14)
-1. Install Samba (see [samba](Samba) page).
+1. Install Samba (see [samba](Samba) page). Useful for transferring files to/from the Roversentry.
+1. Install [Dronekit](Dronekit). 
+
 
 
 ## Power setting
