@@ -11,13 +11,13 @@ The Raspberry Pi interfaces with the PIR (infrared) and Ultrasonic sensors. It w
 | 4-Pin/I2C Connector | Proto Board | HC-SR04 (distance sensor) | <img src=http://ecx.images-amazon.com/images/I/31t%2BNrrz%2BjL.jpg width="20%"  height="20%" > |
 | 3 pin Servo Extension Lead Wire Cable | Radio Control Receiver | APM | <img src=http://ecx.images-amazon.com/images/I/71FDRnDVzgL._SY355_.jpg width="20%"  height="20%" >|
 | 2 pin Dupont cable | Proto Board | APM | <img src=http://g03.a.alicdn.com/kf/HTB1167FIpXXXXbBXFXXq6xXFXXX4/50pcs-lot-200mm-Female-to-Female-2-Pin-Jumper-Wire-Dupont-Cable-20cm-Dual-female-2pin.jpg_640x640.jpg width="20%"  height="20%" > |
-| Power breakout cable | Lipo Battery | APM, RC Motor |  <img src=http://copter.ardupilot.com/wp-content/uploads/sites/2/2012/12/3DR-current-sensor-top.jpg width="20%"  height="20%" > |
+| Power breakout cable | Lipo Battery | APM, RC Motor |  <img src=https://github.com/LPRDev/RoverSentry/blob/master/images/Power%20breakout_.jpg width="20%"  height="20%" > |
 | 15 pin FFC cable  | Arducam |  Raspberry Pi ||
 
 # RC Car Cable connections
 
-Follow the Rover [APM2.x Wiring and Quick Start](http://rover.ardupilot.com/wiki/rover-apm2-setup/) at rover.ardupilot.com. It outlines how to connect the ASC (RC motor), Rc reciever, and APM module using the 3 pin Servo Extension Lead Wire Cables:
-<img src=http://rover.ardupilot.com/wp-content/uploads/sites/4/2013/02/rcsetup.jpg width="70%"  height="70%" >
+Follow the Rover [APM2.x Wiring and Quick Start](http://rover.ardupilot.com/wiki/rover-apm2-setup/) at rover.ardupilot.com. It outlines how to connect the ASC (RC motor), Rc receiver, and APM module using the 3 pin Servo Extension Lead Wire Cables:
+<img src=https://github.com/LPRDev/RoverSentry/blob/master/images/APMrcsetup.jpg width="70%"  height="70%" >
   
 Its useful to keep in mind that ground (the black wire) is always on the outside when connecting the cables to the APM: 
 
