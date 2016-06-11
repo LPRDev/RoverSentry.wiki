@@ -8,7 +8,7 @@
 1. Install [Dronekit](Dronekit). 
 
 
+## Power 
+Power can be supplied to the Raspberry Pi via the micro USB port. Any portable 5v charging battery that at least 6000 mah will probably suffice. These are cheap and widely available for charging iPods and other portable devices. Use of Velcro to secure the battery to the RoverSentry is recommended.  
 
-## Power setting
-
-The Raspberry Pi (by default) only supplies 600 milliamps to the USB ports. You can change the current supplied to the Pi's USB ports to 1.2 amps by editing the file /boot/config.txt and adding the line max_usb_current=1 to the end of the file.
+Note that the Raspberry Pi (by default) only supplies 600 milliamps to the USB ports. You can change the current supplied to the Pi's USB ports to 1.2 amps by editing the file /boot/config.txt and adding the line max_usb_current=1 to the end of the file.
