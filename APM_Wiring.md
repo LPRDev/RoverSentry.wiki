@@ -21,7 +21,7 @@ Follow the Rover [APM2.x Wiring and Quick Start](http://rover.ardupilot.com/wiki
   
 Its useful to keep in mind that ground (the black wire) is always on the outside when connecting the cables to the APM: 
 
-<img src=http://copter.ardupilot.com/wp-content/uploads/sites/2/2013/03/POwerRails.png width="30%"  height="30%" >
+<img src=http://api.ning.com/files/7gJ8RTmrnX0RQ0QYtDZg5U4zzX4Thg2B-Fj-e6jzBlnDNR8U8pOpbF*iHcnrDd9XnS*QtONEwoBV5TOJN5AnStV*xXiTBD6q/POwerRails.png width="30%"  height="30%" >
 
 # Proto board
 The [Raspberry pi proto board](http://www.tinyosshop.com/image/cache/data/Raspberry%20PI/B+prototyping%20shield-2-600x600.jpg) was used to mount connectors for the Raspberry pi cabling. This drawing depicts the connection between the raspberry pi and the proto type board connectors:  
