@@ -13,8 +13,8 @@ The Raspberry Pi utilized the following open source packages:
 
 Custom SW developed for the Rover Sentry consists of the following modules:
 
-* __Rover Web App__ : A custom web application written in php to provide a web interface for the RoverSentry. It provide a live video feed, picture snapshot control, and a gallery capability to view images taken by the RoverSentry. It also provides control over the ArduRover firmware via a set of control buttons that send commands to the ArduRover Firmware (e.g. start, pause, continue, abort mission, interrogate, etc).
-* __APM Control__ : A custom c++ module that sends commands to the APM.
+* __Rover Web App__ : A custom web application written in php to provide a web interface for the RoverSentry. It provide a live video feed, picture snapshot control, and a gallery capability to view images taken by the RoverSentry. It also provides control over the ArduRover firmware (via the CherryPy web app) and provides a set of control buttons that send commands to the ArduRover Firmware (e.g. start, pause, continue, abort mission, interrogate, etc).
+* __CherryPy Web App__ : A custom web application that provides a REST API for controlling the rover. It also manages Dronekit startup and usage. CherryPy only provides primitive GUI support so the Rover Web app handles the complex GUI aspects (Video, snapshots, etc). The CherryPy does provide a basic GUI found on port 9000. 
 * __Sonar app__ : A modified c++ module that utilizes opensource libraries for interfacing to the HC-06 sonar sensor.
 * __PIR app__ : A modified c++ module that utilizes open source libraries for interfacing to the PIR heat sensor.   
 
