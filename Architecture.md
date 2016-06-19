@@ -8,6 +8,7 @@ The Raspberry Pi utilized the following open source packages:
 * [Rapsbian Jesse Operating System](https://www.raspberrypi.org/) that provides wifi via a USB wifi adapter. 
 * [Apache2](https://httpd.apache.org/docs/2.4/) to run the RoverSentry web application.
 * [UV4l](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14) to provide live camera streaming and camera snapshots.
+* [Dronekit](Dronekit) for RaspberryPi to APM communications
 * Bootstrap
 
 Custom SW developed for the Rover Sentry consists of the following modules:
@@ -22,4 +23,4 @@ Custom SW developed for the Rover Sentry consists of the following modules:
 Open Source software:
 
 * [__ArduRover firmware__](https://github.com/diydrones/ardupilot) : This firmware is modified by RoverSentry to provide control via the APM Server.
-
+* [Python Dronekit](http://python.dronekit.io/) 
