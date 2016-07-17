@@ -22,9 +22,10 @@
 * [UART Communications](UART_Communications)
 
 # Rest API
-* Status: raspberrypi:9000/status
-* Halt:  raspberrypi:9000/halt
-* Resume:  raspberrypi:9000/resume
-* Home:  raspberrypi:9000/home
-* Waypoints:  raspberrypi:9000/waypoints
-* Exit
+* Status: <raspberrypi-ip>:9000/status
+* Halt:  <raspberrypi-ip>:9000/halt
+* Resume:  <raspberrypi-ip>:9000/resume
+* Home:  <raspberrypi-ip>:9000/home
+* Waypoints:  <raspberrypi-ip>:9000/waypoints
+Example:
+* curl 192.168.1.22:9000/status
