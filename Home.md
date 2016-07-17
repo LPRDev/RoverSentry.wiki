@@ -22,11 +22,9 @@
 * [UART Communications](UART_Communications)
 
 # Rest API
-* Status
-* Halt
-* Resume
-* Home
-* setHome
-* setNext
-* waypoints
-* exit
+* Status: raspberrypi:9000/status
+* Halt:  raspberrypi:9000/halt
+* Resume:  raspberrypi:9000/resume
+* Home:  raspberrypi:9000/home
+* Waypoints:  raspberrypi:9000/waypoints
+* Exit
