@@ -27,5 +27,7 @@
 * Resume:  <raspberrypi-ip>:9000/resume
 * Home:  <raspberrypi-ip>:9000/home
 * Waypoints:  <raspberrypi-ip>:9000/waypoints
+
+
 Example:
 * curl 192.168.1.22:9000/status
