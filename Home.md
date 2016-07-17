@@ -20,3 +20,13 @@
 * [Raspberry Pi Webapp](webapp)
 * [Ardupilot software hack](APMSW)
 * [UART Communications](UART_Communications)
+
+# Rest API
+* Status
+* Halt
+* Resume
+* Home
+* setHome
+* setNext
+* waypoints
+* exit
