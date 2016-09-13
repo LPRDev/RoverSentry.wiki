@@ -33,4 +33,4 @@ The RoverSentry CherryPy app starts when the Raspberry Pi powers up. If the APM 
 
 # Startup
 Placing a call into the dronekit_init.py within /etc/rc.local was the easist method of getting the CherryPy server up on startup.
-Note: That because the dronekit takes 15 seconds to get a veihicle connection, the web page is not avialble for 15 seconds or so after the RaspberryPy starts (wich takes about 30 seconds on a RaspberryPy2 booting to a command line.
+Note: That because the dronekit takes 15 seconds to get a veihicle connection, the web page is not avialble for 15 seconds or so after the RaspberryPy starts (wich takes about 30 seconds on a RaspberryPy2 booting to a command line).
