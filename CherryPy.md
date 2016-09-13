@@ -4,7 +4,7 @@ One option was to look for simple Restful web server that could take care of the
 
 # CherryPy
 Enter [CherryPy](http://www.cherrypy.org/), which is a minimalist web server written in python. 
-It can be used to provide a simple web page and also supports [Restful calls](http://docs.oracle.com/javaee/6/tutorial/doc/gijqy.html) 
+It can be used to provide a simple web page and also supports [Rest Calls)[RESTAPI] 
 for each of the methods exposed as a web service. The web page is very primitive so it does not replace the RoverSentry Web app. it compliments it.  
 
 Since the Uv4L video streaming sevice uses port 8080 (which is also the default for CherryPy) the CherryPy port was relocated to port 9000. So to acess the page use:
