@@ -17,6 +17,5 @@
 
 # Project Development
 * [Raspberry Pi Webapp](webapp)
-* [Ardupilot software hack](APMSW)
 * [CherryPy](CherryPy)
 
