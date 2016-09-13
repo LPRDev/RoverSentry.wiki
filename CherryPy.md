@@ -11,6 +11,18 @@ Since the Uv4L video streaming sevice uses port 8080 (which is also the default 
 ```
 http://RaspberryPyaddress:9000
 ```
+# RoverySentry CherryPy Application
+The RoverSentry CherryPy app starts when the Raspberry Pi powers up. If the APM module is not connected or fails to operate it will display an error message (see screenshots below). Once APM communication is established the main age is displayed with the following services available:
+
+* ___Status___: Displays all available ArduPilot parameters and settings. These mimic the parameters found on Mission Planner and APM Mission Planner 2.
+* ___Halt___: Stops the RoverySentry.
+* ___Resume___: Starts or Resumes the RoverySentry after a powerdown or a Halt.
+* ___Home___: Return to the Home Location (Warning Ardupilot sets this when the device is powered on)
+* ___SetHome___:Sets Home to the current location.
+* ___Set Next___: Sends the RoverSentry to the selected waypoint
+* ___Waypoints___: Displays all current Waypoints in the mission.
+* ___Exit___: Closes Down CherryPy. Warning you may have to restart the RaspberryPy to strtup the CherryPy service again.
+
 
 # Screen Shots
 
