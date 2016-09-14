@@ -12,7 +12,7 @@
 * [Rover Mechanical Layout] (RoverLayout)
 * [APM Wiring](APM_Wiring)
 * [Raspberry Pi, Uv4l video, Apache, and Samba setup](Raspberry-Pi)
-   * [Dronekit instllation](Dronekit)
+   * [Dronekit installation](Dronekit)
    * [CherryPy installation](http://docs.cherrypy.org/en/latest/install.html)
 
 # User Guides
