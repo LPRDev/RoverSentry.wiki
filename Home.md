@@ -6,17 +6,13 @@
 * [Parts list](partsList)
   * [Rover Sensors](sensors)
 * [Software Sources](Software)
-
-# Architecture
-* [Rover Mechanical Layout] (RoverLayout)
 * [Rover Sentry SW Architecture](Architecture)
 
-
-# APM Specific Designs 
-* [APM to Pi Communication](Ports)
+# How to Build the RoverSentry Platform
+* [Rover Mechanical Layout] (RoverLayout)
 * [APM Wiring](APM_Wiring)
 
 # User Guides
-* [Raspberry Pi Webapp](webapp)
-* [CherryPy](CherryPy)
-* [Mission Planner](Mission-Planner)
+* RoverSentry [Raspberry Pi Webapp](webapp)
+* RoverSentry [CherryPy App](CherryPy)
+* How to use the [Mission Planner](Mission-Planner) to load RoverSentry Missions (waypoints)
