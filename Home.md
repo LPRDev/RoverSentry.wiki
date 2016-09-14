@@ -2,10 +2,12 @@
 <a href="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_1.png">
 <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/RoverSentry_small.png" align="right"></a>
 
-# Project Setup
+# RoverSentry Components
 * [Parts list](partsList)
   * [Rover Sensors](sensors)
 * [Software Sources](Software)
+
+# High Level Design
 * [Rover Sentry SW Architecture](Architecture)
 
 # Building the RoverSentry Vehicle
