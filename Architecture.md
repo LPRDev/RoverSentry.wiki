@@ -21,5 +21,5 @@ Custom SW developed for the Rover Sentry consists of the following modules:
 
 # AutoPilot Controller Module SW (APM 2.6)
 
-* [__ArduRover firmware__](https://github.com/diydrones/ardupilot) Note that Ardupiot no longer support the APM2.6 module: This firmware was modified by RoverSentry ([ardupilotRS](https://github.com/LPRDev/ardupilotRS) to provide control via the APM 2.6 Controller. 
+* [__ArduRover firmware__](https://github.com/diydrones/ardupilot) Note that Ardupiot no longer support the APM2.6 module: This firmware was modified by RoverSentry (refer to the [ardupilotRS](https://github.com/LPRDev/ardupilotRS) project) to provide control via the APM 2.6 Controller. 
 
