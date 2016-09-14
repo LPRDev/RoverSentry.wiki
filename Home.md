@@ -8,7 +8,7 @@
 * [Software Sources](Software)
 * [Rover Sentry SW Architecture](Architecture)
 
-# How to Build the RoverSentry Platform
+# Building the RoverSentry Vehicle
 * [Rover Mechanical Layout] (RoverLayout)
 * [APM Wiring](APM_Wiring)
 
