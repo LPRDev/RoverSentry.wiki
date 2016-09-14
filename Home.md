@@ -5,13 +5,14 @@
 # Project Setup
 * [Parts list](partsList)
 * [Software](Software)
+* [Mission Planner](Mission-Planner)
 
 # Architecture
 * [Rover Mechanical Layout] (RoverLayout)
 * [Rover Sentry SW Architecture](Architecture)
 * [Rover Sensors](sensors)
 
-##APM Specific Designs 
+# APM Specific Designs 
 * [APM to Pi Communication](Ports)
 * [APM Wiring](APM_Wiring)
 
