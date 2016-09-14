@@ -11,6 +11,9 @@
 # Building the RoverSentry Vehicle
 * [Rover Mechanical Layout] (RoverLayout)
 * [APM Wiring](APM_Wiring)
+* [Raspberry Pi, Uv4l video, Apache, and Samba setup](Raspberry-Pi)
+   * [Dronekit instllation](Dronekit)
+   * [CherryPy installation](http://docs.cherrypy.org/en/latest/install.html)
 
 # User Guides
 * RoverSentry [Raspberry Pi Webapp](webapp)
