@@ -4,19 +4,19 @@
 
 # Project Setup
 * [Parts list](partsList)
-* [Software](Software)
-* [Mission Planner](Mission-Planner)
+  * [Rover Sensors](sensors)
+* [Software Sources](Software)
 
 # Architecture
 * [Rover Mechanical Layout] (RoverLayout)
 * [Rover Sentry SW Architecture](Architecture)
-* [Rover Sensors](sensors)
+
 
 # APM Specific Designs 
 * [APM to Pi Communication](Ports)
 * [APM Wiring](APM_Wiring)
 
-# Project Development
+# User Guides
 * [Raspberry Pi Webapp](webapp)
 * [CherryPy](CherryPy)
-
+* [Mission Planner](Mission-Planner)
