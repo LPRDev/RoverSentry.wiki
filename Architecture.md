@@ -11,6 +11,7 @@ The Raspberry Pi utilized the following open source packages:
 * [Dronekit](Dronekit) for RaspberryPi to APM communications
 * Bootstrap
 
+
 Custom SW developed for the Rover Sentry consists of the following modules:
 
 * __Rover Web App__ : A custom web application written in php to provide a web interface for the RoverSentry. It provide a live video feed, picture snapshot control, and a gallery capability to view images taken by the RoverSentry. It also provides control over the ArduRover firmware (via the CherryPy web app) and provides a set of control buttons that send commands to the ArduRover Firmware (e.g. start, pause, continue, abort mission, interrogate, etc).
@@ -18,9 +19,7 @@ Custom SW developed for the Rover Sentry consists of the following modules:
 * __Sonar app__ : A modified c++ module that utilizes opensource libraries for interfacing to the HC-06 sonar sensor.
 * __PIR app__ : A modified c++ module that utilizes open source libraries for interfacing to the PIR heat sensor.   
 
-# AutoPilot Controller Module SW
+# AutoPilot Controller Module SW (APM 2.6)
 
-Open Source software:
+* [__ArduRover firmware__](https://github.com/diydrones/ardupilot) Note that Ardupiot no longer support the APM2.6 module: This firmware was modified by RoverSentry ([ardupilotRS](https://github.com/LPRDev/ardupilotRS) to provide control via the APM 2.6 Controller. 
 
-* [__ArduRover firmware__](https://github.com/diydrones/ardupilot) : This firmware is modified by RoverSentry to provide control via the APM Server.
-* [Python Dronekit](http://python.dronekit.io/) 
