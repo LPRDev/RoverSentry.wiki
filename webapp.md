@@ -13,9 +13,6 @@ Contains a live feed from the drone's main camera, a snapshot button, camera opt
 <a href="https://github.com/LPRDev/RoverSentry/blob/master/images/Webapp/web_app_tablet2.png">
            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/Webapp/web_app_tablet2.png" width="50%" height="50%"></a>
 </center>
-##Control page:
-----
-Contains a control board for custom movement and path routing.
 
 ##Gallery page:
 ----
@@ -25,8 +22,10 @@ Contains a custom photo gallery that allows the user to view, sort, and delete p
            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/Webapp/web_app_gallery.png" width="75%" height="75%"></a></center>
 
 
-
 ##Help page:
 ----
 Provides basic help for operation and information on app settings.
 
+##About page:
+----
+Contains info about the RoverSentry Project.
