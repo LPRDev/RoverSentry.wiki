@@ -37,9 +37,3 @@ The [Raspberry pi proto board](http://www.tinyosshop.com/image/cache/data/Raspbe
 </td>
   </tr>
 </table>
-
-# APM UART mod
-
-The APM 2.6 did not expose the UART needed for Pi to APM communications. This required a hole to be cut in the APM casing above the UART pins. A two pin header needed to be soldered into the holes for the UART as shown in the picture below:
-
-<img src="https://github.com/LPRDev/RoverSentry/blob/master/images/APM_26_UART_Connector_mod.jpg" width="50%"  height="50%" >
