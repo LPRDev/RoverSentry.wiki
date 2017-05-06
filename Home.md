@@ -12,7 +12,7 @@ The Roversentry is an entry level semi autonomous Rover Drone for DIY drone enth
 * [Rover Sentry SW Architecture](Architecture)
 
 # Building the RoverSentry Vehicle
-* [Rover Mechanical Layout] (RoverLayout)
+* [Rover Mechanical Layout](RoverLayout)
 * [APM Wiring](APM_Wiring)
 * [Raspberry Pi, Uv4l video, Apache, and Samba setup](Raspberry-Pi)
    * [Dronekit installation](Dronekit)
