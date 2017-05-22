@@ -1,11 +1,11 @@
-#Rover Sentry web application.
+# Rover Sentry web application.
 ----
 
 The web app will provide a graphical user interface to view a live video feed from the drone, and give the ability to execute basic functions including photo taking, photo management, and path redirection.
 
 The app is comprised of four pages:
 
-##Main page:
+## Main page:
 ----
 Contains a live feed from the drone's main camera, a snapshot button, camera options, and controls to toggle automated background processes.
 
@@ -14,7 +14,7 @@ Contains a live feed from the drone's main camera, a snapshot button, camera opt
            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/Webapp/web_app_tablet2.png" width="50%" height="50%"></a>
 </center>
 
-##Gallery page:
+## Gallery page:
 ----
 Contains a custom photo gallery that allows the user to view, sort, and delete photos taken by the drone and snapshots taken by the user.
  <center>
@@ -22,10 +22,10 @@ Contains a custom photo gallery that allows the user to view, sort, and delete p
            <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/Webapp/web_app_gallery.png" width="75%" height="75%"></a></center>
 
 
-##Help page:
+## Help page:
 ----
 Provides basic help for operation and information on app settings.
 
-##About page:
+## About page:
 ----
 Contains info about the RoverSentry Project.
