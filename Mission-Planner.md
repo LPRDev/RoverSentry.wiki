@@ -1,6 +1,6 @@
 [Mission Planner](http://ardupilot.org/planner/index.html) is a full-featured ground station application for the ArduPilot open source autopilot project. Mission Planner can be used to load the waypoints (GPS coordinates) for RoverSentry to take when its mission is started.
 
-#The Mission
+# The Mission
 Find the location of the property you want RoverSentry to patrol  and enter the gps coodinates on the coordinates the Action Pane (right hand column) of the Flight Plan page (hint use [google maps](http://www.gps-coordinates.net/) and enter the address to find the coordinates). Zoom in to find the property (Mission Planner uses Google Maps to display a satellite image of the property.  Then Click individual points on the path you want to take (each point becomes a "waypoint" on the mission.). When you're done it should look something like this:
 
 <img src="https://github.com/LPRDev/RoverSentry/blob/master/images/Mission%20Planner/MissionPlanner_1.jpg" width="60%"  height="60%" >
